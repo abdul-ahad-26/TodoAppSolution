@@ -1,0 +1,182 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+TodoApp.Client
+</name>
+</assembly>
+<members>
+<member name="T:TodoApp.Client.My.Resources.Resources">
+<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member>
+<member name="P:TodoApp.Client.My.Resources.Resources.ResourceManager">
+<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member>
+<member name="P:TodoApp.Client.My.Resources.Resources.Culture">
+<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member>
+<member name="T:TodoApp.Client.WSTodoService.wsTodo">
+<remarks/>
+</member>
+<member name="M:TodoApp.Client.WSTodoService.wsTodo.#ctor">
+<remarks/>
+</member>
+<member name="E:TodoApp.Client.WSTodoService.wsTodo.HelloWorldCompleted">
+<remarks/>
+</member>
+<member name="E:TodoApp.Client.WSTodoService.wsTodo.GetAllTodosCompleted">
+<remarks/>
+</member>
+<member name="E:TodoApp.Client.WSTodoService.wsTodo.GetTodoByIdCompleted">
+<remarks/>
+</member>
+<member name="E:TodoApp.Client.WSTodoService.wsTodo.CreateTodoCompleted">
+<remarks/>
+</member>
+<member name="E:TodoApp.Client.WSTodoService.wsTodo.UpdateTodoCompleted">
+<remarks/>
+</member>
+<member name="E:TodoApp.Client.WSTodoService.wsTodo.DeleteTodoCompleted">
+<remarks/>
+</member>
+<member name="E:TodoApp.Client.WSTodoService.wsTodo.MarkAsCompleteCompleted">
+<remarks/>
+</member>
+<member name="M:TodoApp.Client.WSTodoService.wsTodo.HelloWorld">
+<remarks/>
+</member>
+<member name="M:TodoApp.Client.WSTodoService.wsTodo.HelloWorldAsync">
+<remarks/>
+</member>
+<member name="M:TodoApp.Client.WSTodoService.wsTodo.HelloWorldAsync(System.Object)">
+<remarks/>
+</member>
+<member name="M:TodoApp.Client.WSTodoService.wsTodo.GetAllTodos(System.Int32)">
+<remarks/>
+</member>
+<member name="M:TodoApp.Client.WSTodoService.wsTodo.GetAllTodosAsync(System.Int32)">
+<remarks/>
+</member>
+<member name="M:TodoApp.Client.WSTodoService.wsTodo.GetAllTodosAsync(System.Int32,System.Object)">
+<remarks/>
+</member>
+<member name="M:TodoApp.Client.WSTodoService.wsTodo.GetTodoById(System.Int32)">
+<remarks/>
+</member>
+<member name="M:TodoApp.Client.WSTodoService.wsTodo.GetTodoByIdAsync(System.Int32)">
+<remarks/>
+</member>
+<member name="M:TodoApp.Client.WSTodoService.wsTodo.GetTodoByIdAsync(System.Int32,System.Object)">
+<remarks/>
+</member>
+<member name="M:TodoApp.Client.WSTodoService.wsTodo.CreateTodo(System.String)">
+<remarks/>
+</member>
+<member name="M:TodoApp.Client.WSTodoService.wsTodo.CreateTodoAsync(System.String)">
+<remarks/>
+</member>
+<member name="M:TodoApp.Client.WSTodoService.wsTodo.CreateTodoAsync(System.String,System.Object)">
+<remarks/>
+</member>
+<member name="M:TodoApp.Client.WSTodoService.wsTodo.UpdateTodo(System.String)">
+<remarks/>
+</member>
+<member name="M:TodoApp.Client.WSTodoService.wsTodo.UpdateTodoAsync(System.String)">
+<remarks/>
+</member>
+<member name="M:TodoApp.Client.WSTodoService.wsTodo.UpdateTodoAsync(System.String,System.Object)">
+<remarks/>
+</member>
+<member name="M:TodoApp.Client.WSTodoService.wsTodo.DeleteTodo(System.Int32)">
+<remarks/>
+</member>
+<member name="M:TodoApp.Client.WSTodoService.wsTodo.DeleteTodoAsync(System.Int32)">
+<remarks/>
+</member>
+<member name="M:TodoApp.Client.WSTodoService.wsTodo.DeleteTodoAsync(System.Int32,System.Object)">
+<remarks/>
+</member>
+<member name="M:TodoApp.Client.WSTodoService.wsTodo.MarkAsComplete(System.Int32)">
+<remarks/>
+</member>
+<member name="M:TodoApp.Client.WSTodoService.wsTodo.MarkAsCompleteAsync(System.Int32)">
+<remarks/>
+</member>
+<member name="M:TodoApp.Client.WSTodoService.wsTodo.MarkAsCompleteAsync(System.Int32,System.Object)">
+<remarks/>
+</member>
+<member name="M:TodoApp.Client.WSTodoService.wsTodo.CancelAsync(System.Object)">
+<remarks/>
+</member>
+<member name="T:TodoApp.Client.WSTodoService.HelloWorldCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:TodoApp.Client.WSTodoService.HelloWorldCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:TodoApp.Client.WSTodoService.HelloWorldCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:TodoApp.Client.WSTodoService.GetAllTodosCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:TodoApp.Client.WSTodoService.GetAllTodosCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:TodoApp.Client.WSTodoService.GetAllTodosCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:TodoApp.Client.WSTodoService.GetTodoByIdCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:TodoApp.Client.WSTodoService.GetTodoByIdCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:TodoApp.Client.WSTodoService.GetTodoByIdCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:TodoApp.Client.WSTodoService.CreateTodoCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:TodoApp.Client.WSTodoService.CreateTodoCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:TodoApp.Client.WSTodoService.CreateTodoCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:TodoApp.Client.WSTodoService.UpdateTodoCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:TodoApp.Client.WSTodoService.UpdateTodoCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:TodoApp.Client.WSTodoService.UpdateTodoCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:TodoApp.Client.WSTodoService.DeleteTodoCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:TodoApp.Client.WSTodoService.DeleteTodoCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:TodoApp.Client.WSTodoService.DeleteTodoCompletedEventArgs.Result">
+<remarks/>
+</member>
+<member name="T:TodoApp.Client.WSTodoService.MarkAsCompleteCompletedEventHandler">
+<remarks/>
+</member>
+<member name="T:TodoApp.Client.WSTodoService.MarkAsCompleteCompletedEventArgs">
+<remarks/>
+</member>
+<member name="P:TodoApp.Client.WSTodoService.MarkAsCompleteCompletedEventArgs.Result">
+<remarks/>
+</member>
+</members>
+</doc>

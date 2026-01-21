@@ -1,0 +1,9 @@
+C:\Users\Teknoloje Solution\source\repos\TodoAppSolution\TodoApp.DataSets\bin\Debug\TodoApp.DataSets.dll
+C:\Users\Teknoloje Solution\source\repos\TodoAppSolution\TodoApp.DataSets\bin\Debug\TodoApp.DataSets.pdb
+C:\Users\Teknoloje Solution\source\repos\TodoAppSolution\TodoApp.DataSets\bin\Debug\TodoApp.DataSets.xml
+C:\Users\Teknoloje Solution\source\repos\TodoAppSolution\TodoApp.DataSets\obj\Debug\TodoApp.DataSets.Resources.resources
+C:\Users\Teknoloje Solution\source\repos\TodoAppSolution\TodoApp.DataSets\obj\Debug\TodoApp.DataSets.vbproj.GenerateResource.cache
+C:\Users\Teknoloje Solution\source\repos\TodoAppSolution\TodoApp.DataSets\obj\Debug\TodoApp.DataSets.vbproj.CoreCompileInputs.cache
+C:\Users\Teknoloje Solution\source\repos\TodoAppSolution\TodoApp.DataSets\obj\Debug\TodoApp.DataSets.dll
+C:\Users\Teknoloje Solution\source\repos\TodoAppSolution\TodoApp.DataSets\obj\Debug\TodoApp.DataSets.xml
+C:\Users\Teknoloje Solution\source\repos\TodoAppSolution\TodoApp.DataSets\obj\Debug\TodoApp.DataSets.pdb

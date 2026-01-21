@@ -1,0 +1,15 @@
+C:\Users\Teknoloje Solution\source\repos\TodoAppSolution\TodoApp.MiddleLayer\bin\Debug\TodoApp.MiddleLayer.dll.config
+C:\Users\Teknoloje Solution\source\repos\TodoAppSolution\TodoApp.MiddleLayer\bin\Debug\TodoApp.MiddleLayer.dll
+C:\Users\Teknoloje Solution\source\repos\TodoAppSolution\TodoApp.MiddleLayer\bin\Debug\TodoApp.MiddleLayer.pdb
+C:\Users\Teknoloje Solution\source\repos\TodoAppSolution\TodoApp.MiddleLayer\bin\Debug\TodoApp.MiddleLayer.xml
+C:\Users\Teknoloje Solution\source\repos\TodoAppSolution\TodoApp.MiddleLayer\bin\Debug\TodoApp.DataSets.dll
+C:\Users\Teknoloje Solution\source\repos\TodoAppSolution\TodoApp.MiddleLayer\bin\Debug\TodoApp.DataSets.pdb
+C:\Users\Teknoloje Solution\source\repos\TodoAppSolution\TodoApp.MiddleLayer\bin\Debug\TodoApp.DataSets.xml
+C:\Users\Teknoloje Solution\source\repos\TodoAppSolution\TodoApp.MiddleLayer\obj\Debug\TodoApp.MiddleLayer.vbproj.AssemblyReference.cache
+C:\Users\Teknoloje Solution\source\repos\TodoAppSolution\TodoApp.MiddleLayer\obj\Debug\TodoApp.MiddleLayer.Resources.resources
+C:\Users\Teknoloje Solution\source\repos\TodoAppSolution\TodoApp.MiddleLayer\obj\Debug\TodoApp.MiddleLayer.vbproj.GenerateResource.cache
+C:\Users\Teknoloje Solution\source\repos\TodoAppSolution\TodoApp.MiddleLayer\obj\Debug\TodoApp.MiddleLayer.vbproj.CoreCompileInputs.cache
+C:\Users\Teknoloje Solution\source\repos\TodoAppSolution\TodoApp.MiddleLayer\obj\Debug\TodoApp.MiddleLayer.vbproj.CopyComplete
+C:\Users\Teknoloje Solution\source\repos\TodoAppSolution\TodoApp.MiddleLayer\obj\Debug\TodoApp.MiddleLayer.dll
+C:\Users\Teknoloje Solution\source\repos\TodoAppSolution\TodoApp.MiddleLayer\obj\Debug\TodoApp.MiddleLayer.xml
+C:\Users\Teknoloje Solution\source\repos\TodoAppSolution\TodoApp.MiddleLayer\obj\Debug\TodoApp.MiddleLayer.pdb

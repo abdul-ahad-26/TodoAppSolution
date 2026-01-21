@@ -1,0 +1,313 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://todoapp.com/webservices/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" targetNamespace="http://todoapp.com/webservices/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://todoapp.com/webservices/">
+      <s:element name="HelloWorld">
+        <s:complexType />
+      </s:element>
+      <s:element name="HelloWorldResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="HelloWorldResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAllTodos">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="userId" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetAllTodosResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetAllTodosResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetTodoById">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="todoId" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="GetTodoByIdResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="GetTodoByIdResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CreateTodo">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="encryptedTodoData" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CreateTodoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CreateTodoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="UpdateTodo">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="encryptedTodoData" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="UpdateTodoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="UpdateTodoResult" type="s:boolean" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="DeleteTodo">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="todoId" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="DeleteTodoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="DeleteTodoResult" type="s:boolean" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="MarkAsComplete">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="todoId" type="s:int" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="MarkAsCompleteResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="MarkAsCompleteResult" type="s:boolean" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="HelloWorldSoapIn">
+    <wsdl:part name="parameters" element="tns:HelloWorld" />
+  </wsdl:message>
+  <wsdl:message name="HelloWorldSoapOut">
+    <wsdl:part name="parameters" element="tns:HelloWorldResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetAllTodosSoapIn">
+    <wsdl:part name="parameters" element="tns:GetAllTodos" />
+  </wsdl:message>
+  <wsdl:message name="GetAllTodosSoapOut">
+    <wsdl:part name="parameters" element="tns:GetAllTodosResponse" />
+  </wsdl:message>
+  <wsdl:message name="GetTodoByIdSoapIn">
+    <wsdl:part name="parameters" element="tns:GetTodoById" />
+  </wsdl:message>
+  <wsdl:message name="GetTodoByIdSoapOut">
+    <wsdl:part name="parameters" element="tns:GetTodoByIdResponse" />
+  </wsdl:message>
+  <wsdl:message name="CreateTodoSoapIn">
+    <wsdl:part name="parameters" element="tns:CreateTodo" />
+  </wsdl:message>
+  <wsdl:message name="CreateTodoSoapOut">
+    <wsdl:part name="parameters" element="tns:CreateTodoResponse" />
+  </wsdl:message>
+  <wsdl:message name="UpdateTodoSoapIn">
+    <wsdl:part name="parameters" element="tns:UpdateTodo" />
+  </wsdl:message>
+  <wsdl:message name="UpdateTodoSoapOut">
+    <wsdl:part name="parameters" element="tns:UpdateTodoResponse" />
+  </wsdl:message>
+  <wsdl:message name="DeleteTodoSoapIn">
+    <wsdl:part name="parameters" element="tns:DeleteTodo" />
+  </wsdl:message>
+  <wsdl:message name="DeleteTodoSoapOut">
+    <wsdl:part name="parameters" element="tns:DeleteTodoResponse" />
+  </wsdl:message>
+  <wsdl:message name="MarkAsCompleteSoapIn">
+    <wsdl:part name="parameters" element="tns:MarkAsComplete" />
+  </wsdl:message>
+  <wsdl:message name="MarkAsCompleteSoapOut">
+    <wsdl:part name="parameters" element="tns:MarkAsCompleteResponse" />
+  </wsdl:message>
+  <wsdl:portType name="wsTodoSoap">
+    <wsdl:operation name="HelloWorld">
+      <wsdl:input message="tns:HelloWorldSoapIn" />
+      <wsdl:output message="tns:HelloWorldSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllTodos">
+      <wsdl:input message="tns:GetAllTodosSoapIn" />
+      <wsdl:output message="tns:GetAllTodosSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTodoById">
+      <wsdl:input message="tns:GetTodoByIdSoapIn" />
+      <wsdl:output message="tns:GetTodoByIdSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CreateTodo">
+      <wsdl:input message="tns:CreateTodoSoapIn" />
+      <wsdl:output message="tns:CreateTodoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateTodo">
+      <wsdl:input message="tns:UpdateTodoSoapIn" />
+      <wsdl:output message="tns:UpdateTodoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteTodo">
+      <wsdl:input message="tns:DeleteTodoSoapIn" />
+      <wsdl:output message="tns:DeleteTodoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="MarkAsComplete">
+      <wsdl:input message="tns:MarkAsCompleteSoapIn" />
+      <wsdl:output message="tns:MarkAsCompleteSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="wsTodoSoap" type="tns:wsTodoSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="HelloWorld">
+      <soap:operation soapAction="http://todoapp.com/webservices/HelloWorld" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllTodos">
+      <soap:operation soapAction="http://todoapp.com/webservices/GetAllTodos" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTodoById">
+      <soap:operation soapAction="http://todoapp.com/webservices/GetTodoById" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CreateTodo">
+      <soap:operation soapAction="http://todoapp.com/webservices/CreateTodo" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateTodo">
+      <soap:operation soapAction="http://todoapp.com/webservices/UpdateTodo" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteTodo">
+      <soap:operation soapAction="http://todoapp.com/webservices/DeleteTodo" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="MarkAsComplete">
+      <soap:operation soapAction="http://todoapp.com/webservices/MarkAsComplete" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="wsTodoSoap12" type="tns:wsTodoSoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="HelloWorld">
+      <soap12:operation soapAction="http://todoapp.com/webservices/HelloWorld" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllTodos">
+      <soap12:operation soapAction="http://todoapp.com/webservices/GetAllTodos" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTodoById">
+      <soap12:operation soapAction="http://todoapp.com/webservices/GetTodoById" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CreateTodo">
+      <soap12:operation soapAction="http://todoapp.com/webservices/CreateTodo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateTodo">
+      <soap12:operation soapAction="http://todoapp.com/webservices/UpdateTodo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteTodo">
+      <soap12:operation soapAction="http://todoapp.com/webservices/DeleteTodo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="MarkAsComplete">
+      <soap12:operation soapAction="http://todoapp.com/webservices/MarkAsComplete" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="wsTodo">
+    <wsdl:port name="wsTodoSoap" binding="tns:wsTodoSoap">
+      <soap:address location="https://localhost:44301/wsTodo.asmx" />
+    </wsdl:port>
+    <wsdl:port name="wsTodoSoap12" binding="tns:wsTodoSoap12">
+      <soap12:address location="https://localhost:44301/wsTodo.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>
